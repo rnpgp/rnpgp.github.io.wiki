@@ -2,11 +2,15 @@ Title: Modernising documentation of RNP with Doxygen
 
 # About RNP
 
-RNP (https://www.rnpgp.org) is an open-source high-performance C++ library of a set of cryptographic tools compliant to the OpenPGP (RFC 4880) standard. It works on multiple platforms (Linux, macOS,  Windows). It is currently used in the Mozilla Thunderbird, the email application with 35M+ installations around the world. 
+RNP (https://www.rnpgp.org) is an open-source, openly-licensed RNP cryptography suite, which aims to facilitate usable end-to-end encryption based on zero-trust. The RNP suite is officially supported and funded by Mozilla and EU’s Horizons 2020 (through NLNet). RNP is used by Mozilla’s Thunderbird to enable end-to-end encryption across its 35+ million users, enabling Thunderbird to be the world’s most popular mail client that supports end-to-end encryption. RNP has undergone heavy security testing by Mozilla and Cure53, with public security reports provided on the Internet.
+
+Its high-performance C++ library provides a set of cryptographic primitives compliant to the OpenPGP (RFC 4880) standard. It works on multiple platforms (Linux, macOS,  Windows). 
 
 # Volunteer Mentors
+
 The following individuals of the project community have offered to act as volunteer mentors for this project:
-* Ronald Tse, Vice President of CalConnect, chair of CalConnect TC VCARD, convenor for ISO/TC 154/WG 4 and 5, Canadian representative to the ISO Machine-Readable Standards group and IEC SG 12
+
+* Daniel Wyatt, Lead Developer of the RNP OpenPGP library, IETF contributor, previously at FEMA, Google Summer of Code participant
 * Wong Wai Kit, formerly a professorial staff at the Hang Seng University of Hong Kong in the area of security and cloud, an experienced technical writer in government-funded projects.  
 
 # Project description
