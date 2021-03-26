@@ -33,6 +33,6 @@ We would consider the project successful if, after publication of the new docume
 |Swag|200|5,000.00|Project T-shirts (with shipping)|
 ||TOTAL|5,000.00|
  
-Additional information
+# Additional information
 We have no experience in Google Seasons of Docs but some members of the team are experienced technical writers. We know how we can work with the appointed technical writer  to develop a user-friendly guide.
 
