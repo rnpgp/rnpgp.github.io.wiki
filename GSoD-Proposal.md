@@ -15,7 +15,12 @@ The following individuals of the project community have offered to act as volunt
 
 # Project description
 ## Our Project’s problem
-Documentation of codes with on-going development is a big headache of development teams. It is very often that existing documentations are outdated and thus are not helpful. Doxygen is a more scalable way to update the documentation as it parses the sources and generates the documentation. Documentation can be made up-to-date easily. This project aims to (i) review and update the existing documentation to be up-to-date and more user-friendly, and (ii) let the technical writer (learn and) use the doxy platform for easier future update of documentation.
+
+RNP currently provides a minimal API documentation as an integrated library, which is insufficient for most developers who need to perform native integration, and inadequate for those who utilize RNP from the command line. Better documentation will aid more pairs of eyes to review and improve adoption of the RNP library, which will help expose problems not yet discovered in RNP. This category of work aims to provide a reference guide for both the library and CLI, and provide a set of guides for easier adoption of the RNP components.
+
+Documentation of codes with on-going development is a big headache of development teams. It is very often that existing documentations are outdated and thus are not helpful. Doxygen is a more scalable way to update the documentation as it parses the sources and generates the documentation. Documentation can be made up-to-date easily. 
+
+This project aims to (i) review and update the existing documentation to be up-to-date and more user-friendly, and (ii) let the technical writer (learn and) use the doxy platform for easier future update of documentation.
 
 ## Project scope
 
